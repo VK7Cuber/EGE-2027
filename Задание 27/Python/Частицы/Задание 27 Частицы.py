@@ -61,3 +61,66 @@ for A in klaster_1: # не забываем, что вместо klaster_1 у н
                                          # расстояние между которыми по итогу будет самым минимальным
 
 print(E_min)
+
+
+
+# Задача с ЕГКР от 12.12
+# def getEn(p):
+#     x, y, vx, vy, m, pr = p
+#     return 0.5 * m * (vx**2 + vy**2)
+
+# def d(a, b):
+#     x1, y1 = a[0], a[1]
+#     x2, y2 = b[0], b[1]
+#     return ((x2-x1)**2 + (y2-y1)**2)**0.5
+
+# f = open("27_33418.txt")
+# kl1 = []
+# kl2 = []
+# kl3 = []
+# kl4 = []
+# for line in f:
+#     dt = list(map(lambda a: a.replace(",", "."), line.split()))
+#     x, y, vx, vy, m = map(float, dt[:-1])
+#     pr = dt[-1]
+#     data = [x, y, vx, vy, m, pr]
+#     en = getEn(data)
+#     if en < 8:
+#         kl1.append(data)
+#     elif 10 < en < 16:
+#         kl2.append(data)
+#     elif 16 < en < 24:
+#         kl3.append(data)
+#     elif en > 24:
+#         kl4.append(data)
+
+# # kl = kl1
+# # s = list(filter(lambda k: k[-1] == "II", kl))
+# # kamaz = -1
+# # for a in kl:
+# #     for b in kl:
+# #         d_ = d(a, b)
+# #         if d_ > kamaz:
+# #             kamaz = d_
+# # print(kamaz)
+# # 63.83326692643874
+# # 62.610099307807026
+# # 62.19843706057864
+# q1 = 68.14463724487817
+
+
+# # kl = kl1
+# # kamin = 10**10
+# # en = -1
+# # for a in kl:
+# #     s = 0
+# #     for b in kl:
+# #         s += abs(getEn(a) - getEn(b))
+# #     if s < kamin:
+# #         kamin = s
+# #         en = getEn(a)
+# # print(en)
+# # 5.941037730386652
+# # 13.029494970543363
+# # 19.94617687443801
+# q2 = 27.012484026869327
